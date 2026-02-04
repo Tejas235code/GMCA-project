@@ -1,0 +1,80 @@
+/* ===== AUTH PAGE BACKGROUND ===== */
+body {
+    background: #f2f2f2;
+}
+
+/* ===== AUTH FORM CONTAINER ===== */
+.auth-container {
+    width: 360px;
+    margin: 60px auto;
+    background: #fff;
+    border: 2px solid orange;
+    border-radius: 6px;
+    padding: 18px 22px;
+    box-shadow: 0 0 14px rgba(0,0,0,0.25);
+}
+
+/* ===== TITLE ===== */
+.auth-title {
+    background: orange;
+    color: white;
+    text-align: center;
+    padding: 8px;
+    font-weight: bold;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+/* ===== LABELS ===== */
+.auth-container label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+/* ===== INPUTS ===== */
+.auth-container input {
+    width: 100%;
+    padding: 7px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+/* ===== SUBMIT BUTTON ===== */
+.auth-btn {
+    width: 100%;
+    background: orange;
+    color: white;
+    border: none;
+    padding: 8px;
+    margin-top: 15px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.auth-btn:hover {
+    background: darkorange;
+}
+
+/* ===== ERROR ===== */
+.err {
+    color: red;
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+/* ===== FOOT LINK ===== */
+.auth-link {
+    text-align: center;
+    margin-top: 12px;
+}
+
+.auth-link a {
+    text-decoration: none;
+    color: #6c63ff;
+    font-size: 13px;
+}

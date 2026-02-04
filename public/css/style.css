@@ -1,0 +1,106 @@
+/* ===== PROFILE IMAGES ===== */
+.left-profiles {
+    display: flex;
+    gap: 10px;
+}
+
+.profile-group {
+    display: flex;
+    gap: 15px;
+}
+
+.profile-item {
+    text-align: center;
+    color: white;
+}
+
+.profile-item img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.profile-item img:hover {
+    transform: scale(1.05);
+}
+
+.profile-item span {
+    display: block;
+    margin-top: 5px;
+    font-size: 13px;
+}
+
+/* Mobile profile scaling */
+@media (max-width: 768px) {
+    .profile-item img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .top-header {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+/* ===== CALCULATOR ===== */
+/* ===== CALCULATOR ===== */
+.calculator {
+    width: 260px;
+    margin: 30px auto;
+    background: #333;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Display */
+.calculator input#result {
+    width: 100%;
+    height: 45px;
+    background: #b2ebf2;
+    border: none;
+    font-size: 22px;
+    text-align: right;
+    padding-right: 10px;
+    margin-bottom: 12px;
+    border-radius: 4px;
+}
+
+/* Button grid */
+.calculator .buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+/* All buttons */
+.calculator button {
+    height: 40px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    background: #f2f2f2;
+}
+
+/* Operator buttons */
+.calculator button:nth-child(5),
+.calculator button:nth-child(9),
+.calculator button:nth-child(13),
+.calculator button:nth-child(16),
+.calculator button:nth-child(18) {
+    background: orange;
+    color: white;
+}
+
+/* Equal button */
+.calculator button:nth-child(17) {
+    background: #ddd;
+}
+
+/* Clear button */
+.calculator button:first-child {
+    background: #ff4d4d;
+    color: white;
+}
